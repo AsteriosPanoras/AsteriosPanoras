@@ -8,6 +8,11 @@ I build machine learning models and data tools, and I check that the results hol
 
 **Tools:** Python · pandas · SciPy · LightGBM · XGBoost · Java · SQL
 
+## Education
+
+- **MSc in Data and Web Science**, School of Informatics, Aristotle University of Thessaloniki (in progress)
+- **BSc in Informatics (Computer Science)**, Aristotle University of Thessaloniki, GPA 8.22/10
+
 ## Competition results (Kaggle)
 
 | Result | Competition | Task |
