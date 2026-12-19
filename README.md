@@ -14,6 +14,8 @@ I build machine learning models and data tools, and I check that the results hol
 |---|---|---|
 | Bronze medal, 456th of 7,275 teams | Enveda CASMI 2026 | Identifying molecules from mass spectra |
 | 24th of 1,070 teams | Soil Grain Size Distributions | Computer vision on soil photographs |
+| 134th of 3,768 teams (top 4%) | Playground S6E11: Credit Card Fraud | Fraud detection with a stacked ensemble and nested cross-validation |
+| 395th of 3,543 teams (top 12%) | ARC Prize 2026, ARC-AGI-2 | AI reasoning on abstract puzzles |
 
 [Kaggle profile](https://www.kaggle.com/asteriospanoras): Notebooks Master (149 of 56,505), Datasets Expert (151 of 12,755), as of December 2026.
 
