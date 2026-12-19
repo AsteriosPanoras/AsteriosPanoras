@@ -11,7 +11,7 @@ I build machine learning models and data tools, and I check that the results hol
 ## Education
 
 - **MSc in Data and Web Science**, School of Informatics, Aristotle University of Thessaloniki (in progress)
-- **BSc in Informatics (Computer Science)**, Aristotle University of Thessaloniki, GPA 8.22/10
+- **BSc in Informatics (Computer Science)**, Aristotle University of Thessaloniki, GPA 8.22/10 (2022–2026)
 
 ## Competition results (Kaggle)
 
