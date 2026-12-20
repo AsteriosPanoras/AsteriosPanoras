@@ -8,6 +8,13 @@ I build machine learning models and data tools, and I check that the results hol
 
 **Tools:** Python · pandas · SciPy · LightGBM · XGBoost · Java · SQL
 
+## Highlights
+
+- **Kaggle:** Notebooks Master (10 silver, 5 bronze) and Datasets Expert, bronze medal in Enveda CASMI 2026 (456 / 7,275)
+- **QuestDB:** [pull request merged](https://github.com/questdb/questdb/pull/5274)
+- **pandas:** [bug report confirmed by a maintainer](https://github.com/pandas-dev/pandas/issues/73125), [fix under review](https://github.com/pandas-dev/pandas/pull/73140)
+- **MAPIE:** [feature pull request under review](https://github.com/scikit-learn-contrib/MAPIE/pull/1046)
+
 ## Education
 
 - **MSc in Data and Web Science**, School of Informatics, Aristotle University of Thessaloniki (in progress)
