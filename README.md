@@ -8,11 +8,12 @@ MSc student in Data & Web Science, Aristotle University of Thessaloniki. I work 
 
 - **Kaggle:** Notebooks Master (11 silver, 4 bronze medals) and Datasets Expert, competition bronze medal in Enveda CASMI 2026 (456th of 7,275 teams)
 - **Research:** first author of [Re-select or Learn? A Supervisory Layer for Rule-Based HVAC Control](https://openreview.net/forum?id=H3QYNyhOq5), NeurIPS 2026 workshop (Smart Buildings Challenge), with Apostolos Tsiakalos ([code and data](https://github.com/AsteriosPanoras/supervisory-layer-hvac))
-- **Open source:** merged in QuestDB, approved in XGBoost and Feast, under review in pandas, SciPy, LightGBM, Hugging Face tokenizers and more
+- **Open source:** merged in GIFT-Eval (Salesforce) and QuestDB, approved in XGBoost and Feast, under review in pandas, SciPy, LightGBM, Hugging Face tokenizers and more
 
 ## Open source
 
 **Merged**
+- [GIFT-Eval (Salesforce) #313](https://github.com/SalesforceAIResearch/gift-eval/pull/313): Seasonal Naive fallback in the naive baseline
 - [QuestDB #5274](https://github.com/questdb/questdb/pull/5274): `INTEGER` alias for `INT` in SQL
 
 **Approved, waiting to be merged**
@@ -31,7 +32,6 @@ MSc student in Data & Web Science, Aristotle University of Thessaloniki. I work 
 **Under review: forecasting**
 - [MAPIE #1046](https://github.com/scikit-learn-contrib/MAPIE/pull/1046): SPCI prediction intervals for time series
 - [statsforecast #1383](https://github.com/Nixtla/statsforecast/pull/1383): ETS variance computation fix
-- [GIFT-Eval #313](https://github.com/SalesforceAIResearch/gift-eval/pull/313): Seasonal Naive fallback in the naive baseline
 - [epftoolbox #40](https://github.com/jeslago/epftoolbox/pull/40): crash with NumPy 2
 
 **Under review: infrastructure, drones and tracking**
