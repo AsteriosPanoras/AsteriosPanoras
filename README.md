@@ -2,7 +2,7 @@
 
 MSc student in Data & Web Science, Aristotle University of Thessaloniki. I work on machine learning for time series and tabular data, and I check that results hold before I report them.
 
-[Kaggle](https://www.kaggle.com/asteriospanoras) · [LinkedIn](https://www.linkedin.com/in/asterios-panoras-b67187391) · [Paper](https://openreview.net/forum?id=H3QYNyhOq5)
+[Kaggle](https://www.kaggle.com/asteriospanoras) · [LinkedIn](https://www.linkedin.com/in/asterios-panoras-b67187391) · [Google Scholar](https://scholar.google.com/citations?user=EhYgoC4AAAAJ) · [Paper](https://openreview.net/forum?id=H3QYNyhOq5)
 
 ## Highlights
 
@@ -66,5 +66,6 @@ Notebooks rank 138 of 56,271 and datasets rank 130 of 12,870, as of December 202
 
 - **MSc in Data and Web Science**, Aristotle University of Thessaloniki (2026–2027)
 - **BSc in Informatics (Computer Science)**, Aristotle University of Thessaloniki, 8.22/10 (2022–2026)
+  - Thesis: [Forecasting energy and weather parameters using big data methods](https://ikee.lib.auth.gr/record/376832) (in Greek), supervised by Apostolos Tsiakalos
 
 **Tools:** Python · pandas · SciPy · LightGBM · XGBoost · Java · SQL
